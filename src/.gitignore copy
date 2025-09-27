@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+node_modules/
+dist/
+build/
+.env
+# Build folder
+build/
+
+# Env files
+.env
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Mac OS / Windows system files
+.DS_Store
+Thumbs.db
+
+

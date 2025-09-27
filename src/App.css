@@ -1,0 +1,2230 @@
+.footer {
+  background-color: #222;
+  color: #ccc;
+  padding: 20px;
+  text-align: center;
+  margin-top: 40px;
+  padding: 30px;
+}
+
+.footer-header h2 {
+  color: #fff;
+  margin: 0;
+}
+
+.footer-header p {
+  margin: 5px 0 15px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.footer-links {
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.footer-copy {
+  font-size: 13px;
+  color: #777;
+}
+.page {
+  margin: 40px 30px;
+}
+.stats-grid {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 200px;
+  flex-wrap: wrap;
+}
+.stat-card {
+  background-color: green;
+  width: 270px;
+  height: 170px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.v {
+  margin-top: 50px;
+}
+.counter-grids {
+  display: flex;
+  justify-content: space-evenly;
+}
+/* الصفحة العامة */
+.page {
+  max-width: 950px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c3e50;
+}
+
+/* العنوان الرئيسي */
+.page h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2.2rem;
+  background: linear-gradient(90deg, #3498db, #9b59b6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* الكارد */
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* هيدر الكارد */
+.card-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.card-icon {
+  font-size: 26px;
+  margin-right: 12px;
+}
+
+.card-header h3 {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #34495e;
+}
+
+/* المحتوى */
+.card-content {
+  line-height: 1.7;
+  font-size: 1rem;
+  color: #555;
+}
+
+/* جزء المعلومات */
+.routing-info {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.info-item {
+  flex: 1;
+  min-width: 220px;
+  background: #f8f9fb;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #eaeaea;
+}
+
+.info-item h4 {
+  color: #27ae60;
+  margin-bottom: 10px;
+}
+
+/* الأزرار */
+.route-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.route-buttons button {
+  padding: 12px 18px;
+  border: none;
+  background: linear-gradient(135deg, #3498db, #9b59b6);
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.route-buttons button:hover {
+  background: linear-gradient(135deg, #2980b9, #8e44ad);
+  transform: translateY(-2px);
+}
+
+/* اسم الصفحة */
+.route-name {
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+/* مثال الكود */
+.routing-example pre {
+  background: #1e1e1e;
+  color: #f8f8f2;
+  padding: 14px;
+  border-radius: 10px;
+  overflow-x: auto;
+  font-family: "Fira Code", monospace;
+  font-size: 0.9rem;
+}
+/* 🌟 تنسيقات عامة */
+body {
+  font-family: "Cairo", sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* 🌟 الحاوية الرئيسية */
+.page {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: "Cairo", sans-serif;
+  direction: rtl;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* 🌟 شبكة الكروت */
+.grid-layout {
+  display: grid;
+  gap: 25px;
+  grid-template-columns: 1fr;
+}
+/* 🌟 الكروت */
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  padding: 20px;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+.card-icon {
+  font-size: 22px;
+}
+
+.card-content {
+  margin-top: 10px;
+}
+
+/* 🌟 القوائم */
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.todo-input input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.todo-input button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #4cafef;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.todo-input button:hover {
+  background: #2196f3;
+}
+
+.todo-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-list li {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.todo-list li:hover {
+  background: #f9f9f9;
+}
+
+/* 🌟 العداد */
+.counter-widget {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.counter-controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.counter-controls .btn {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #eee;
+  transition: background 0.2s;
+}
+
+.counter-controls .btn:hover {
+  background: #ddd;
+}
+
+.counter-value {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* 🌟 الإحصائيات */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.stat-card {
+  background: #f7f9fc;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 20px;
+  font-weight: bold;
+  display: block;
+  margin-top: 5px;
+}
+/* شبكة الكروت */
+.grid-layout {
+  display: grid;
+  gap: 25px;
+  grid-template-columns: 1fr;
+}
+
+/* في الشاشات الكبيرة */
+@media (min-width: 992px) {
+  .grid-layout {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  /* الكروت اللي تاخد العرض كله */
+  .full-width {
+    grid-column: 1 / -1;
+  }
+}
+/* 🌟 شبكة الإحصائيات */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* 🌟 الكارت بتاع الإحصائية */
+.stat-card {
+  background: linear-gradient(135deg, #f9f9f9, #f1f1f1);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card h4 {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.stat-number {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+/* 📝 عدد المهام */
+.stat-card:nth-child(1) {
+  background: linear-gradient(135deg, #42a5f5, #64b5f6);
+  color: white;
+}
+
+/* ✅ المكتمل */
+.stat-card:nth-child(2) {
+  background: linear-gradient(135deg, #66bb6a, #81c784);
+  color: white;
+}
+
+/* 🔢 قيمة العداد */
+.stat-card:nth-child(3) {
+  background: linear-gradient(135deg, #ffa726, #ffb74d);
+  color: white;
+}
+
+/* 👤 عمر المستخدم */
+.stat-card:nth-child(4) {
+  background: linear-gradient(135deg, #ab47bc, #ba68c8);
+  color: white;
+}
+
+.stat-number {
+  color: inherit; /* يخلي الرقم ياخد نفس لون النص */
+}
+/* 🌟 الحاوية */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 أعمدة على الكمبيوتر */
+  gap: 20px;
+  margin: 20px 0;
+}
+
+/* 📱 موبايل */
+@media (max-width: 600px) {
+  .stats-grid {
+    grid-template-columns: 1fr; /* كارت واحد في الصف */
+  }
+}
+
+/* 📱 تابلت */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 × 2 */
+  }
+}
+
+/* 🌍 الصفحة الرئيسية */
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background: #f8f9fc;
+}
+
+.page h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2rem;
+  color: #444;
+}
+
+/* 📦 الكارت الأساسي */
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  color: #fff;
+}
+
+.card-icon {
+  font-size: 1.5rem;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+/* ⚖️ مقارنة Props و State */
+.state-comparison {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.comparison-item {
+  flex: 1;
+  background: #f0f2f8;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.comparison-item h4 {
+  margin-bottom: 8px;
+  color: #555;
+}
+
+/* 🔢 العداد */
+.counter-widget {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.counter-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.counter-controls button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #667eea;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+
+.counter-controls button:hover {
+  background: #5566cc;
+}
+
+.counter-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.counter-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.counter-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.counter-actions button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #4facfe;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.counter-actions button:hover {
+  background: #368dd9;
+}
+
+/* 👤 بطاقة المستخدم */
+.user-editor {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.editor-controls {
+  flex: 1;
+}
+
+.input-group {
+  margin-bottom: 12px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.user-preview {
+  flex: 1;
+}
+
+.user-card {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  background: #f0f2f8;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.user-avatar {
+  font-size: 2.5rem;
+}
+
+.user-info h4 {
+  margin: 0;
+  color: #333;
+}
+
+/* 📊 قسم الإحصائيات */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* 📱 Responsive */
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .state-comparison {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 500px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* 📄 الصفحة الرئيسية */
+.page {
+  padding: 30px;
+  font-family: "Cairo", sans-serif;
+  background: #f9f9f9;
+  min-height: 100vh;
+  color: #333;
+}
+
+.page h1 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 25px;
+  color: #4a4a4a;
+}
+
+/* 🃏 الكروت */
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.card-header h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.card-icon {
+  font-size: 1.6rem;
+  margin-right: 10px;
+}
+
+.card-content p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* ℹ️ Info box */
+.info-box {
+  background: #f0f7ff;
+  border-left: 4px solid #3498db;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.info-box h4 {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+  color: #2c3e50;
+}
+
+.info-box ul {
+  padding-left: 20px;
+}
+
+.info-box li {
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+/* 👤 كارت المستخدم */
+.user-card {
+  display: flex;
+  align-items: center;
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.1);
+}
+
+.user-avatar {
+  font-size: 2rem;
+  margin-right: 15px;
+}
+
+.user-info h4 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #34495e;
+}
+
+.user-info p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.user-card button {
+  margin-top: 8px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #3498db;
+  color: white;
+  transition: 0.3s;
+}
+
+.user-card button:hover {
+  background: #2980b9;
+}
+
+/* 🧑‍💻 قسم البطاقات */
+.props-demo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+/* 💻 كود المثال */
+.code-example {
+  background: #272822;
+  color: #f8f8f2;
+  padding: 15px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+.code-example h4 {
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.code-example pre {
+  margin: 0;
+  font-size: 0.9rem;
+  font-family: "Courier New", monospace;
+}
+/* 🌟 Navbar أساسي */
+.custom-navbar {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  padding: 12px 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* 🚀 البراند */
+.custom-navbar .brand {
+  font-weight: bold;
+  font-size: 1.3rem;
+  color: #fff;
+  transition: 0.3s;
+}
+.custom-navbar .brand:hover {
+  color: #f9f871;
+}
+
+/* 📌 اللينكات */
+.custom-navbar .nav-link {
+  color: #fff;
+  margin: 0 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.custom-navbar .nav-link:hover {
+  color: #222;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 8px;
+  padding: 5px 12px;
+}
+
+/* ✅ Active link */
+.custom-navbar .nav-link.active {
+  background: #fff;
+  color: #0077ff !important;
+  border-radius: 8px;
+  padding: 5px 12px;
+  font-weight: bold;
+}
+/* 🌟 Navbar */
+.custom-navbar {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  padding: 12px 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* 🚀 العنوان */
+.custom-navbar .brand {
+  font-weight: bold;
+  font-size: 1.3rem;
+  color: #fff;
+  margin-right: 40px; /* ✨ مسافة إضافية بين العنوان واللينكات */
+  transition: 0.3s;
+}
+.custom-navbar .brand:hover {
+  color: #f9f871;
+}
+
+/* 📌 الروابط */
+.custom-navbar .nav-links {
+  gap: 20px; /* ✨ مسافات متساوية بين الروابط */
+  display: flex;
+  align-items: center;
+}
+.custom-navbar .nav-link {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+.custom-navbar .nav-link:hover {
+  color: #222;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* ✅ Active link */
+.custom-navbar .nav-link.active {
+  background: #fff;
+  color: #0077ff !important;
+  font-weight: bold;
+}
+.hero {
+  text-align: center; /* يخلي النصوص في النص */
+  padding: 80px 20px; /* مسافة من فوق وتحت ويمين وشمال */
+  background: #f9f9f9; /* خلفية فاتحة عشان تبرز النص */
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px; /* مسافة تحت العنوان */
+  color: #222;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 40px; /* مسافة إضافية بين الفقرة وأي عناصر بعدها */
+}
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(
+    135deg,
+    #f1f5f9,
+    #e2e8f0
+  ); /* خلفية ناعمة متدرجة */
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: #1e293b; /* نفس لون العناوين في الهيدر */
+  font-weight: bold;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #475569; /* رمادي غامق للنصوص */
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+/* 🔲 الحاوية الرئيسية للكروت */
+.HomeCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px; /* مسافة بين الكروت */
+  padding: 40px 20px;
+  background: #f8fafc; /* خلفية فاتحة */
+}
+
+/* 🎴 الكروت نفسها */
+.HomeCards .card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.HomeCards .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* ✨ العنوان */
+.HomeCards .card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* 📋 النصوص */
+.HomeCards .card p {
+  color: #475569;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.HomeCards .card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.HomeCards .card ul li {
+  margin: 6px 0;
+  color: #334155;
+  font-size: 0.95rem;
+  position: relative;
+  padding-left: 20px;
+}
+
+.HomeCards .card ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #38bdf8;
+}
+/* 🎴 الكارت */
+.HomeCard {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ✨ تأثير عند المرور */
+.HomeCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* 🏷️ الهيدر (الأيقونة + العنوان) */
+.HomeCard .header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+/* 🎨 الأيقونة */
+.HomeCard .icon {
+  font-size: 1.8rem;
+  background: #38bdf8; /* سماوي متناسق مع الهيدر */
+  color: white;
+  border-radius: 10px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 📝 العنوان */
+.HomeCard h3 {
+  font-size: 1.3rem;
+  margin: 0;
+  color: #0f172a; /* لون غامق */
+}
+
+/* 📋 المحتوى */
+.HomeCard .content p {
+  color: #475569;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.HomeCard .content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.HomeCard .content ul li {
+  margin: 6px 0;
+  color: #334155;
+  font-size: 0.95rem;
+  position: relative;
+  padding-left: 20px;
+}
+
+/* ✅ استبدال النقاط بـ ✔ */
+.HomeCard .content ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #38bdf8;
+}
+/* 🃏 الكارت الرئيسي */
+.routes {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 30px;
+  margin: 40px auto;
+  max-width: 800px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* 🏷️ العنوان */
+.routes .title {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: #0f172a;
+}
+
+/* ✨ النص */
+.routes .quick-start p {
+  font-size: 1.1rem;
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+/* 📌 أزرار البدء */
+.start-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* 🎨 الأزرار */
+.start-buttons .btn {
+  background: #38bdf8;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* ✨ تأثير hover */
+.start-buttons .btn:hover {
+  background: #0ea5e9;
+  transform: translateY(-4px);
+}
+/* 🎨 الفوتر */
+.footer {
+  background: #0f172a; /* نفس لون الهيدر */
+  color: #e2e8f0;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 40px;
+}
+
+/* 🏷️ العنوان + الوصف */
+.footer-header h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #38bdf8; /* أزرق سماوي */
+}
+
+.footer-header p {
+  font-size: 1rem;
+  color: #94a3b8; /* رمادي فاتح */
+  margin-bottom: 25px;
+}
+
+/* 🔗 الروابط */
+.footer-links {
+  margin-bottom: 20px;
+}
+
+.footer-links a {
+  margin: 0 12px;
+  color: #e2e8f0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-size: 1rem;
+}
+
+.footer-links a:hover {
+  color: #38bdf8;
+}
+
+/* 📌 حقوق النشر */
+.footer-copy {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin-top: 15px;
+}
+/* 📝 الصفحة */
+.page {
+  padding: 40px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.page h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0f172a;
+}
+
+/* 🎴 الكروت العامة */
+.card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.card-icon {
+  font-size: 1.6rem;
+}
+
+.card-content p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* 📦 info box */
+.info-box {
+  margin-top: 15px;
+  padding: 15px;
+  background: #f1f5f9;
+  border-left: 4px solid #38bdf8;
+  border-radius: 10px;
+}
+
+.info-box h4 {
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.info-box ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #334155;
+}
+
+/* 👥 بطاقات المستخدمين */
+.props-demo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.user-card {
+  display: flex;
+  gap: 15px;
+  background: #f8fafc;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.user-avatar {
+  font-size: 2.2rem;
+}
+
+.user-info h4 {
+  margin: 0;
+  color: #0f172a;
+}
+
+.user-info p {
+  margin: 4px 0;
+  color: #475569;
+}
+
+/* 📖 كود الاستخدام */
+.code-example {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  overflow-x: auto;
+}
+
+.code-example h4 {
+  margin-bottom: 10px;
+  color: #38bdf8;
+}
+
+.code-example pre {
+  margin: 0;
+  font-family: "Fira Code", monospace;
+}
+.card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  margin: 20px 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+  padding: 15px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.card-content {
+  padding: 20px;
+}
+.counter-widget {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.counter-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 10px 0;
+}
+
+.counter-controls button {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.counter-controls button:hover {
+  opacity: 0.85;
+}
+
+.counter-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.user-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.user-avatar {
+  font-size: 2.5rem;
+}
+
+.user-info h4 {
+  margin: 0;
+  color: #333;
+}
+
+.user-info p {
+  margin: 3px 0;
+  color: #666;
+}
+.input-group {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.input-group label {
+  font-weight: bold;
+  color: #444;
+}
+
+.input-group input {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.4);
+}
+.counter-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.counter-actions button {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.counter-actions button:hover {
+  opacity: 0.9;
+}
+/* 🎨 ستايل عام للصفحة */
+.page.active {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+  font-family: "Cairo", sans-serif;
+  color: #333;
+}
+
+/* 🃏 البطاقات */
+.card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card-header {
+  color: #fff;
+  padding: 15px;
+  border-radius: 15px 15px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.card-header h3 {
+  margin: 0;
+  font-size: 20px;
+}
+.card-icon {
+  font-size: 24px;
+}
+.card-content {
+  padding: 20px;
+}
+
+/* ⚖️ مقارنة Props vs State */
+.state-comparison {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+.comparison-item {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 12px;
+  flex: 1;
+  margin: 0 10px;
+  text-align: center;
+}
+.comparison-item h4 {
+  margin-bottom: 10px;
+  color: #0077cc;
+}
+
+/* 🔢 العداد */
+.counter-widget {
+  text-align: center;
+}
+.counter-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 15px 0;
+}
+.counter-controls button {
+  background: #0077cc;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-size: 20px;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.counter-controls button:hover {
+  background: #005fa3;
+}
+.counter-value {
+  font-size: 24px;
+  font-weight: bold;
+}
+.counter-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+.counter-actions {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.counter-actions button {
+  background: #f39c12;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.counter-actions button:hover {
+  background: #e67e22;
+}
+
+/* 👤 تعديل المستخدم */
+.user-editor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.editor-controls {
+  flex: 1;
+  min-width: 250px;
+}
+.input-group {
+  margin-bottom: 15px;
+}
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+.input-group input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: border 0.3s ease;
+}
+.input-group input:focus {
+  border: 1px solid #0077cc;
+  outline: none;
+}
+.user-preview {
+  flex: 1;
+  min-width: 250px;
+}
+.user-card {
+  display: flex;
+  align-items: center;
+  background: #f5f8fa;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+.user-avatar {
+  font-size: 40px;
+  margin-right: 15px;
+}
+.user-info h4 {
+  margin: 0 0 5px;
+}
+.user-info p {
+  margin: 3px 0;
+}
+.user-info button {
+  background: #0077cc;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.user-info button:hover {
+  background: #005fa3;
+}
+/* 🌐 الصفحة العامة */
+.page {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+  font-family: "Cairo", sans-serif;
+  color: #333;
+}
+
+/* 🃏 البطاقات */
+.card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.card-header h3 {
+  margin: 0;
+  font-size: 20px;
+}
+.card-icon {
+  font-size: 22px;
+}
+.card-content {
+  padding: 20px;
+}
+/* 🌐 الصفحة العامة */
+.q-page {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+  font-family: "Cairo", sans-serif;
+  color: #333;
+}
+
+/* 🃏 البطاقات */
+.q-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+.q-card:hover {
+  transform: translateY(-5px);
+}
+.q-card-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.q-card-header h3 {
+  margin: 0;
+  font-size: 20px;
+}
+.q-card-icon {
+  font-size: 22px;
+}
+.q-card-content {
+  padding: 20px;
+}
+
+/* 📝 تودو ليست */
+.q-todo-list {
+  max-width: 500px;
+  margin: auto;
+}
+.q-todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.q-todo-input input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.q-todo-input input:focus {
+  border: 1px solid #667eea;
+  outline: none;
+}
+.q-todo-input button {
+  background: #667eea;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.q-todo-input button:hover {
+  background: #4b5bdc;
+}
+.q-todo-list ul {
+  list-style: none;
+  padding: 0;
+}
+.q-todo-list li {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #f5f7fa;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, text-decoration 0.3s;
+}
+.q-todo-list li:hover {
+  background: #ebeff5;
+}
+.q-todo-list li.completed {
+  text-decoration: line-through;
+  background: #d1e7dd;
+  color: #2e7d32;
+}
+
+/* 🔢 العدادات */
+.q-counter-grids {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.q-counter-widget {
+  flex: 1;
+  min-width: 250px;
+  text-align: center;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+.q-counter-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 15px 0;
+  gap: 10px;
+}
+.q-counter-controls .q-btn {
+  background: #667eea;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 15px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.q-counter-controls .q-btn:hover {
+  background: #4b5bdc;
+}
+.q-counter-value {
+  font-size: 22px;
+  font-weight: bold;
+}
+.q-counter-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* 📊 الإحصائيات */
+.q-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+.q-stat-card {
+  background: #f5f7fa;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+.q-stat-card h4 {
+  margin-bottom: 8px;
+  color: #764ba2;
+}
+.q-stat-number {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+.q-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px; /* المسافة بين البطاقات */
+  margin-top: 20px;
+}
+
+.q-stat-card {
+  background: #f3f4f6; /* خلفية فاتحة */
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.q-stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.q-stat-card h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #333;
+}
+
+.q-stat-number {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4f46e5; /* لون متناسق مع الهيدر */
+}
+.q-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px; /* المسافة بين البطاقات */
+  margin-top: 20px;
+}
+
+.q-stat-card {
+  background: #f3f4f6; /* خلفية فاتحة */
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.q-stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.q-stat-card h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #333;
+}
+
+.q-stat-number {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4f46e5; /* لون متناسق مع الهيدر */
+}
+.q-card.q-routes {
+  background: #eef2ff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin: 20px 0;
+  text-align: center;
+}
+
+.q-title {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #4f46e5; /* لون متناسق مع الهيدر */
+}
+
+.q-quick-start p {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #333;
+}
+
+.q-start-buttons {
+  display: flex;
+  gap: 10px; /* المسافة بين الأزرار */
+  justify-content: center;
+  flex-wrap: wrap; /* للأجهزة الصغيرة */
+}
+
+.q-btn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.q-btn:hover {
+  background: #6366f1;
+  transform: translateY(-2px);
+}
+.q-navbar {
+  background: #4f46e5; /* لون متناسق مع بقية الموقع */
+  padding: 10px 20px;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.q-brand {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.q-toggler {
+  border: none;
+  background: transparent;
+  color: white;
+}
+
+.q-toggler-icon {
+  width: 25px;
+  height: 2px;
+  background: white;
+  display: block;
+  position: relative;
+}
+
+.q-toggler-icon::before,
+.q-toggler-icon::after {
+  content: "";
+  width: 25px;
+  height: 2px;
+  background: white;
+  position: absolute;
+  left: 0;
+}
+
+.q-toggler-icon::before {
+  top: -8px;
+}
+
+.q-toggler-icon::after {
+  top: 8px;
+}
+
+.q-nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  padding-left: 0;
+}
+
+.q-nav-link {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.q-nav-link:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+/* Navbar الرئيسي */
+.app-navbar {
+  background-color: #4f46e5;
+  color: white;
+  padding: 12px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* الحاوية */
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* العلامة التجارية */
+.navbar-brand {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+/* الروابط */
+.navbar-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+/* رابط فردي */
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ======== استجابة الأجهزة الصغيرة ======== */
+.nav-toggle {
+  display: none;
+}
+
+.nav-toggle-label {
+  display: none;
+  cursor: pointer;
+  width: 30px;
+  height: 25px;
+  position: relative;
+}
+
+.nav-toggle-label span,
+.nav-toggle-label span::before,
+.nav-toggle-label span::after {
+  display: block;
+  background-color: white;
+  position: absolute;
+  height: 3px;
+  width: 100%;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+.nav-toggle-label span::before {
+  content: "";
+  top: -8px;
+}
+
+.nav-toggle-label span::after {
+  content: "";
+  top: 8px;
+}
+
+@media (max-width: 768px) {
+  .navbar-links {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background-color: #4f46e5;
+    flex-direction: column;
+    display: none;
+    gap: 0;
+    text-align: center;
+  }
+
+  .navbar-links li {
+    margin: 12px 0;
+  }
+
+  .nav-toggle:checked + .nav-toggle-label + .navbar-links {
+    display: flex;
+  }
+
+  .nav-toggle-label {
+    display: block;
+  }
+}
+.app-footer {
+  background-color: #4f46e5; /* نفس لون الهيدر */
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.app-footer .footer-header h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.app-footer .footer-header p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #d1d5db; /* لون فاتح قليلاً للوضوح */
+}
+
+.app-footer .footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.app-footer .footer-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.app-footer .footer-links a:hover {
+  color: #fbbf24; /* لون أصفر عند المرور */
+  transform: translateY(-2px);
+}
+
+.app-footer .footer-copy {
+  font-size: 14px;
+  color: #d1d5db;
+}
+.home-card {
+  background-color: #eef2ff; /* لون فاتح متناسق مع الهيدر */
+  border-radius: 12px;
+  padding: 20px;
+  margin: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.home-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.home-card-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.home-card-icon {
+  font-size: 28px;
+  margin-right: 10px;
+}
+
+.home-card-title {
+  font-size: 20px;
+  color: #4f46e5; /* نفس لون الهيدر */
+}
+
+.home-card-content {
+  font-size: 16px;
+  color: #1f2937;
+}
+
+.home-card-content ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.home-card-content li {
+  margin-bottom: 5px;
+}
+/* البطاقة العامة */
+.props-card {
+  background-color: #eef2ff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.props-card-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.props-card-icon {
+  font-size: 28px;
+  margin-right: 10px;
+}
+
+.props-card-content {
+  font-size: 16px;
+  color: #1f2937;
+}
+
+/* بطاقات المستخدم */
+.user-card-props {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s;
+}
+
+.user-card-props:hover {
+  transform: translateY(-3px);
+}
+
+.user-avatar-props {
+  font-size: 40px;
+  margin-right: 15px;
+}
+
+.user-info-props h4 {
+  margin: 0 0 5px 0;
+}
+
+.user-info-props p {
+  margin: 2px 0;
+}
+
+.btn-edit {
+  margin-top: 10px;
+  background-color: #4f46e5;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-edit:hover {
+  background-color: #4338ca;
+}
+
+/* صندوق المعلومات */
+.info-box {
+  background-color: #f0f4ff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.info-box ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.info-box li {
+  margin-bottom: 5px;
+}
